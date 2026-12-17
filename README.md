@@ -13,7 +13,7 @@ Complete ROS 2 (Humble) pipeline for **Track 4** in the AutoDRIVE F1TENTH simula
 | Test | Objective | Result |
 |---|---|---|
 | **Test 1 — Stability** | 10 consecutive laps without collision | ✅ **10/10 laps completed (0 collisions)** — Best lap: **44.326 s** (`~46 s` avg, `0.02–0.19 m` path error) |
-| **Test 2 — Fastest Lap** | Speed & controller optimization | ✅ **Clean laps (0 collisions)** — Fastest lap: **25.602 s** (`1.35–1.94 m/s`) |
+| **Test 2 — Fastest Lap** | Speed & controller optimization | ✅ **3/3 clean laps (0 collisions)** — Fastest lap: **26.257 s** (`25.602 s` peak) |
 | **ROS 2 Bag (`rosbag`)** | Recorded autonomous run telemetry | ✅ `track4_rosbag/` (`5.7 MiB`, `133.86 s`, `20,455` messages across 6 topics) |
 
 ### Test 1 — 10-Lap Stability Log (`test1_10laps_results.log`)
@@ -33,8 +33,9 @@ Complete ROS 2 (Humble) pipeline for **Track 4** in the AutoDRIVE F1TENTH simula
 ### Test 2 — Fastest Lap Log (`test2_fastest_lap_video.log`)
 | Lap | Lap Time (s) | Best Lap (s) | Collisions |
 |---:|---:|---:|---:|
-| 1 | **25.602** | **25.602** | 0 |
-| 2 | 26.817 | **25.602** | 0 |
+| 1 | **26.257** | **26.257** | 0 |
+| 2 | 26.871 | **26.257** | 0 |
+| 3 | 26.896 | **26.257** | 0 |
 
 ---
 
@@ -100,4 +101,4 @@ Complete ROS 2 (Humble) pipeline for **Track 4** in the AutoDRIVE F1TENTH simula
 - **Mapping (SLAM)**: `<add video link>`
 - **Path Planning & Smoothing**: `<add video link>`
 - **Test 1 (10 Laps Without Collision)**: [Watch Video (YouTube)](https://youtu.be/fY4VcS53Y1A)
-- **Test 2 (Fastest Lap — 25.602 s)**: `<add video link>`
+- **Test 2 (Fastest Lap — 26.257 s)**: [Watch Video (YouTube)](https://youtu.be/GFrX47GE0Hs)
