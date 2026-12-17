@@ -98,5 +98,6 @@ Complete ROS 2 (Humble) pipeline for **Track 4** in the AutoDRIVE F1TENTH simula
    ```
 
 ## Videos
+- **Mapping (SLAM) & Path Planning / Smoothing**: [Watch Video (YouTube)](https://youtu.be/xoNQgz57j14)
 - **Test 1 (10 Laps Without Collision)**: [Watch Video (YouTube)](https://youtu.be/fY4VcS53Y1A)
 - **Test 2 (Fastest Lap — 3 Laps, Best: 26.257 s)**: [Watch Video (YouTube)](https://youtu.be/GFrX47GE0Hs)
