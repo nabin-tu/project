@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+lap_results.log
+maps/track4_map.*
+maps/track4_path_preview.png
