@@ -45,6 +45,7 @@ Complete ROS 2 (Humble) pipeline for **Track 4** in the AutoDRIVE F1TENTH simula
 - **Bridge Fixes**: Configured `python-socketio==4.2.0` and `python-engineio==3.13.0` for AutoDRIVE's Socket.IO v2 protocol, and hardened `autodrive_bridge.py` against missing optional telemetry keys in the custom Track 4 build.
 - **Output Map**: `maps/F1Tenth_map.pgm` & `maps/F1Tenth_map.yaml` (`220 × 362` @ `0.05 m/pix`, origin `[-5.46, -9.12, 0]`).
 - **Helper Driver**: `slam_driver.py`
+- **Demo Video**: [Watch Mapping (SLAM) Video](https://youtu.be/xoNQgz57j14)
 
 ## 2. Global Path Planning (Dijkstra)
 - **Script**: `path_planner.py`
@@ -63,6 +64,7 @@ Complete ROS 2 (Humble) pipeline for **Track 4** in the AutoDRIVE F1TENTH simula
   3. Rotates and orients index `0` to match the exact Track 4 spawn point `(-1.36, -7.58)` heading forward (`+X`).
 - **Verified Safety**: Minimum wall clearance `0.500 m`, mean wall clearance `1.129 m`, max curvature `1.446`.
 - **Preview**: `maps/F1Tenth_map_preview.png`
+- **Demo Video**: [Watch Path Planning & Smoothing Video](https://youtu.be/O64z5Xy22HU)
 
 ![Track 4 Smoothed Waypoints](maps/F1Tenth_map_preview.png)
 
